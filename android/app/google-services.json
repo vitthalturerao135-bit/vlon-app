@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "501867177433",
+    "project_id": "vlon-2732a",
+    "storage_bucket": "vlon-2732a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501867177433:android:a89794e36246ed0929a5c8",
+        "android_client_info": {
+          "package_name": "com.vlon.vlon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "501867177433-6f7igj3a6kftu2q0vuhhjgfiatbgf1s8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vlon.vlon",
+            "certificate_hash": "55dd92b250ee029af12e3e11544d9528b13a968b"
+          }
+        },
+        {
+          "client_id": "501867177433-m4j18u8pb7a2264vv57bqiuif18tdhtc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4EHvJnjjUAjOG9vN0UPIG0jelJJUMoZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "501867177433-m4j18u8pb7a2264vv57bqiuif18tdhtc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
